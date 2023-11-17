@@ -1,12 +1,10 @@
-# SFSU Documentation
-
-## Introduction
+# Introduction
 
 SFSU, or **S**tupid **F**ast **S**coop **U**tilities, is a collection of functions, that replace the slowest parts of the [Scoop](https://scoop.sh) Windows package manager
 
-## Getting Started
+# Getting Started
 
-### Installation
+## Installation
 
 The easiest, and recommended way to install SFSU is to use the [Scoop](https://scoop.sh) package manager, like so:
 
@@ -24,9 +22,9 @@ Otherwise, you may download the latest release from the [Github releases page](h
 
 All releases are also on [VirusTotal](https://www.virustotal.com/), for you to check the hashes
 
-## Commands
+# Commands
 
-### Search
+## Search
 
 Search for a package
 
@@ -42,7 +40,7 @@ This can be fixed by putting a `^` at the start of the search, and a `$` at the 
 
 > ⚠️ NOTE: The above is untrue at the moment, this will be fixed ASAP. Issue: [#165](https://github.com/jewlexx/sfsu/issues/165)
 
-#### Arguments
+### Arguments
 
 - `-C/--case-sensitive`
 
@@ -56,23 +54,23 @@ This can be fixed by putting a `^` at the start of the search, and a `$` at the 
 
   Search only installed packages. Works similarly to running `sfsu list | grep <NAME>`
 
-### List
+## List
 
 List all installed packages
 
-#### Arguments
+### Arguments
 
 - `<NAME>`
 
 > DEPRECATED: Use `sfsu search <NAME>` instead
 
-### Hook
+## Hook
 
 Generate shell hooks
 
 Prints the hook for the supplied shell, allowing one to use `sfsu` instead of `scoop` for its supported commands
 
-#### Arguments
+### Arguments
 
 - `-D/--disable`
 
@@ -85,19 +83,19 @@ Prints the hook for the supplied shell, allowing one to use `sfsu` instead of `s
 
   Possible values are: `powershell`, `bash`, `zsh`, `nu`
 
-### Unused Buckets
+## Unused Buckets
 
 Find buckets that do not have any installed packages
 
 Will print a list of buckets, of which all of the packages are not installed
 
-### Describe
+## Describe
 
 Provides information about a particular `scoop` package, installed or not
 
 Acts pretty similar to `scoop info`, but lists every matching package in every bucket, in a more compact, non-powershell format, and slightly less verbose
 
-#### Arguments
+### Arguments
 
 - `<PACKAGE>`
 
