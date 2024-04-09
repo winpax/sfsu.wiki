@@ -1,1 +1,0 @@
-This has been moved to [the book](https://jewlexx.github.io/sfsu/)
