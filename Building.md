@@ -9,7 +9,8 @@
 - [Rustup](https://rustup.rs/)
 - [Rust](https://www.rust-lang.org/) toolchain matching the one referenced in [rust-toolchain.toml](rust-toolchain.toml) (should be automatically installed)
 - [Visual Studio](https://visualstudio.microsoft.com/) - Set up as Rustup recommends
-- [PowerShell v7](https://github.com/PowerShell/PowerShell) - Optional, used for the [generate-release](generate-release.ps1) script and Scoop itself
+- [Just](https://github.com/casey/just) - Optional, used for generating releases, but not required expressly for builds
+- [PowerShell v7](https://github.com/PowerShell/PowerShell) - Optional, used by Scoop itself
 
 ### Building
 
