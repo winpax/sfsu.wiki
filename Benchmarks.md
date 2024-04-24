@@ -1,5 +1,3 @@
-# Benchmarks
-
 > [!NOTE]
 > These benchmarks may not accurately represent the speeds on your system.
 > While they do provide a relative measurement, your environment and results **will** be different.
