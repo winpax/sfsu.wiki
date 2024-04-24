@@ -1,8 +1,9 @@
-# Benchmarks [^1]
+# Benchmarks
 
 > [!NOTE]
 > These benchmarks may not accurately represent the speeds on your system.
 > While they do provide a relative measurement, your environment and results **will** be different.
+> These benchmarks are done after warmups. You will likely see far greater improvements when run on "cold" systems. Results will also differ depending on search request and the number of results, as well as installed buckets, and a few other factors
 
 On average, `sfsu search` is **~400** times faster than regular `scoop search` and **~5** times faster than [scoop-search](https://github.com/shilangyu/scoop-search).
 
@@ -14,7 +15,9 @@ On average, `sfsu search` is **~400** times faster than regular `scoop search` a
 
 Done on a _AMD Ryzen 9 7900X @ 5.5GHz_ with _32GB_ of RAM at 5200MHz and 11 scoop buckets, as listed below
 
-## Searching [^search-version]
+## Searching
+
+> Run on sfsu version [v1.10.3][v1.10.3], Hok version [v0.1.0-beta.4][hokv0.1.0-beta.4], scoop-search version [1.4.1](https://github.com/shilangyu/scoop-search/releases/tag/v1.4.1), and Scoop's [develop branch][scoop-develop]
 
 ```shell
 $ hyperfine --warmup 5 'sfsu search google' 'hok search google' 'scoop-search google' 'scoop search google'
@@ -58,7 +61,9 @@ Summary
     7.70 ± 0.21 times faster than scoop search google
 ```
 
-## Listing [^list-version]
+## Listing
+
+> Run on sfsu version [v1.10.3][v1.10.3], Hok version [v0.1.0-beta.4][hokv0.1.0-beta.4], and Scoop's [develop branch][scoop-develop]
 
 ```shell
 $ hyperfine --warmup 5 'sfsu list' 'hok list' 'scoop list'
@@ -80,7 +85,9 @@ Summary
    17.21 ± 0.77 times faster than scoop list
 ```
 
-## Info [^info-version]
+## Info
+
+> Run on sfsu version [v1.10.3][v1.10.3], Hok version [v0.1.0-beta.4][hokv0.1.0-beta.4], and Scoop's [develop branch][scoop-develop]
 
 Hok does not have the `Updated at` and `Updated by` fields.
 As such, for the sake of fairness, I have split the benchmark in two.
@@ -133,11 +140,6 @@ Summary
 | emulators    | <https://github.com/borger/scoop-emulators.git>      |
 | lemon        | <https://github.com/hoilc/scoop-lemon>               |
 | personal     | <https://github.com/jewlexx/personal-scoop.git>      |
-
-[^1]: These benchmarks are done after warmups. You will likely see far greater improvements when run on "cold" systems. Results will also differ depending on search request and the number of results, as well as installed buckets, and a few other factors
-[^search-version]: Run on sfsu version [v1.10.3][v1.10.3], Hok version [v0.1.0-beta.4][hokv0.1.0-beta.4], scoop-search version [1.4.1](https://github.com/shilangyu/scoop-search/releases/tag/v1.4.1), and Scoop's [develop branch][scoop-develop]
-[^info-version]: Run on sfsu version [v1.10.3][v1.10.3], Hok version [v0.1.0-beta.4][hokv0.1.0-beta.4], and Scoop's [develop branch][scoop-develop]
-[^list-version]: Run on sfsu version [v1.10.3][v1.10.3], Hok version [v0.1.0-beta.4][hokv0.1.0-beta.4], and Scoop's [develop branch][scoop-develop]
 
 [v1.10.3]: https://github.com/jewlexx/sfsu/releases/tag/v1.10.3
 [hokv0.1.0-beta.4]: https://github.com/chawyehsu/hok/releases/tag/v0.1.0-beta.4
