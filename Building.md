@@ -1,6 +1,6 @@
 # Building yourself
 
-> ⚠️ Instructions are only for Windows for now
+> ⚠️ sfsu can only be built on Windows
 
 ## Windows
 
